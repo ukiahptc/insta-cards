@@ -1,0 +1,24 @@
+{
+  "theme": "ai",
+  "date": "2026-12-15",
+  "kicker": "AI 글로벌 브리핑 · 12월 15일",
+  "handle": "@ukiahptc_ai",
+  "cards": [
+    {"type":"cover","emoji":"✋","pre":"값싼 AI가","hook":["값은 그대로","화면까지 조작"],"twist":"하루에 세 회사가 나란히"},
+    {"type":"list","title":"오늘 딱 3개만","items":[
+      {"emoji":"💸","text":"DeepSeek 새 판, 값 그대로"},
+      {"emoji":"🖱️","text":"OpenAI Skydive, 맥 화면 조작"},
+      {"emoji":"📬","text":"구글 Gemini Agent, 결제까지"}]},
+    {"type":"point","no":"①","tag":"오늘의 화제","emoji":"💸","big":"0.15달러","unit":"입력 100만 토큰당 (DeepSeek 직접 제공가)","title":"값은 그대로, 조작은 늘었다","easy":"같은 값 도시락에 반찬이 늘었어요","facts":["12월 14일 V4.1 Flash 새 판","해커뉴스 1,756점·댓글 760개","조작 시험 83.3점(회사 발표)"]},
+    {"type":"point","no":"②","tag":"모델","emoji":"🍞","big":"264억 개","unit":"매개변수 (Thinking Machines Inkling)","title":"다듬기 전 원재료 모델 공개","easy":"완성된 빵 대신 반죽을 나눠 줬어요","facts":["12월 11일 공개, 상업 이용 가능","파일 약 20GB, 메모리 32GB 권장","연구·추가 학습용 출발점"]},
+    {"type":"point","no":"③","tag":"디자인","emoji":"🎬","big":"1,209점","unit":"영상 순위 1위 Kung Fu Santa Preview","title":"출시 전 모델이 영상 1위","easy":"데뷔 전 참가자가 1등을 했어요","facts":["Artificial Analysis 12월 15일","2위 HappyWan 1,197점","대세: 그림은 OpenAI 독주"]},
+    {"type":"point","no":"④","tag":"이렇게 쓰더라","emoji":"🎮","big":"1시간","unit":"DeepSeek 새 판으로 게임 만든 시간","title":"같은 숙제를 다시 시켜 비교","easy":"전학생에게 같은 숙제를 내 봤어요","facts":["3D 게임·블렌더 애니메이션","해커뉴스 160점·댓글 57개","시간·호출 횟수·결과물 비교"]},
+    {"type":"point","no":"⑤","tag":"깃허브","emoji":"⭐","big":"73,242","unit":"hindsightai/hindsight 별 (12월 15일 기준)","title":"AI에게 배우는 기억을 단다","easy":"매일 까먹는 AI에게 일기장을 줘요","facts":["주간 +7,709, MIT 라이선스","기억·떠올리기·되돌아보기","대화 기록 저장, 권한 먼저 확인"]},
+    {"type":"point","no":"⑥","tag":"빅테크","emoji":"📬","big":"결제까지","unit":"구글 Gemini Agent가 맡는 일","title":"메일·달력 여는 구글 비서","easy":"메일함 열쇠를 가진 비서예요","facts":["해커뉴스 344점·댓글 182개","발송·결제 전에는 확인받음","한국도 순차 제공 대상"]},
+    {"type":"why","title":"그래서 뭐가 달라져?","items":[
+      {"emoji":"🧭","text":"모델값보다 데이터가 어디로 가나"},
+      {"emoji":"✅","text":"확인 단계·권한 범위 설계가 핵심"},
+      {"emoji":"🔐","text":"AI 가두는 도구도 버전·열쇠 점검"}]},
+    {"type":"end","emoji":"🔑","lines":["새 직원에게 사무실 열쇠와","법인카드를 준 날과 비슷하다"],"punch":"어디까지 맡길지 먼저 정하기","cta":"저장하고 내일 이어 보기"}
+  ]
+}
