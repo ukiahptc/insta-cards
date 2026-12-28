@@ -1,0 +1,24 @@
+{
+  "theme": "ai",
+  "date": "2026-12-28",
+  "kicker": "AI 글로벌 브리핑 · 12월 28일",
+  "handle": "@ukiahptc_ai",
+  "cards": [
+    {"type":"cover","emoji":"🪜","pre":"AI 회사들이","hook":["사다리 걷어찬다","해커뉴스 757점"],"twist":"구글도 암호 해독을 막았다"},
+    {"type":"list","title":"오늘 딱 3개만","items":[
+      {"emoji":"🪜","text":"사다리 걷어차기 글, 해커뉴스 1위"},
+      {"emoji":"🔒","text":"구글 Gemini, 암호 해독 돕기 차단"},
+      {"emoji":"🎙️","text":"텔레그램, 30MiB 받아쓰기 모델"}]},
+    {"type":"point","no":"①","tag":"오늘의 화제","emoji":"🪜","big":"757점","unit":"해커뉴스 1위 (사다리 걷어차기 글)","title":"AI 회사가 사다리를 치운다","easy":"먼저 올라간 형들이 사다리를 치웠대요","facts":["Josh Strange, 12월 27일 글","댓글 345개, 모두 개인 의견","구글도 Gemini 암호 해독 차단"]},
+    {"type":"point","no":"②","tag":"모델","emoji":"🎙️","big":"30MiB","unit":"텔레그램 TinyASR(받아쓰기 모델) 파일 크기","title":"휴대폰 안에서 도는 받아쓰기","easy":"인터넷 없이 말을 글로 받아 적어요","facts":["언어별 파일 30~38MiB","메모리 약 46MB 사용","폴드7에서 말 속도의 약 39배(회사)"]},
+    {"type":"point","no":"③","tag":"디자인","emoji":"🏘️","big":"3차원 공간","unit":"텐센트 Hy World 3","title":"사진 한 장이 걸어 다닐 공간으로","easy":"글만 써도 입체 마을이 생겨요","facts":["The Decoder, 12월 27일 보도","장면 재배치·이어 붙이기 가능","대세: 그림 1위 GPT-Image-2.5"]},
+    {"type":"point","no":"④","tag":"이렇게 쓰더라","emoji":"🕵️","big":"AI 100%","unit":"사람이 말한 글에 내린 판정 (Pangram)","title":"AI 글 판별기, 직접 시험했더니","easy":"판별기 점수만 믿고 의심하면 안 돼요","facts":["XDA 편집자 Adam Conway 시험","옛 문체 ChatGPT 글은 사람 판정","같은 글이 4.1판 AI, 4.2판 사람"]},
+    {"type":"point","no":"⑤","tag":"깃허브","emoji":"⭐","big":"약 126,600","unit":"Panniantong/Agent-Reach 별 (12월 28일 기준)","title":"AI가 SNS를 읽고 오는 도구","easy":"AI에게 주는 SNS 출입증이에요","facts":["하루 +1,925, 일간 최대 증가","읽기 전용, MIT(자유 이용) 조건","부계정 로그인 권고, 약관 확인"]},
+    {"type":"point","no":"⑥","tag":"보안","emoji":"🤖","big":"12분","unit":"관리자가 되돌리기까지 (oh-my-pi 저장소)","title":"검토 AI 봇이 낯선 코드를 실행","easy":"숙제 검사 로봇이 쪽지대로 움직였어요","facts":["Rad Kawar, 12월 27일 공개","본줄기 README에 두 줄 기록","환경 설정값 54개도 읽혔다"]},
+    {"type":"why","title":"그래서 뭐가 달라져?","items":[
+      {"emoji":"🎙️","text":"녹음을 밖으로 안 보내는 받아쓰기"},
+      {"emoji":"💳","text":"AI 일꾼에 줄 계정·지출 한도부터"},
+      {"emoji":"🚫","text":"검토 봇은 외부 입력 실행 금지"}]},
+    {"type":"end","emoji":"📚","lines":["큰 도서관은 서가를 잠그는 중","사람들은 집 책장을 다시 센다"],"punch":"집 책장도 문단속은 필수","cta":"저장하고 내일 이어 보기"}
+  ]
+}
